@@ -162,7 +162,6 @@
             "group": "Crop Protection",
             "pages": [
               "features/crop-protection",
-              "features/crop-protection/scout-photo-diagnosis",
               "features/crop-protection/pest-forecasts",
               "features/crop-protection/regional-outbreak-alerts",
               "features/crop-protection/outbreak-map"
@@ -176,7 +175,6 @@
               "features/compliance-and-records/sfi-2026-evidence",
               "features/compliance-and-records/spray-log-with-mapp-check",
               "features/compliance-and-records/electronic-spray-records",
-              "features/compliance-and-records/eudr-dossier",
               "features/compliance-and-records/one-compliance-vault",
               "features/compliance-and-records/records-timeline",
               "features/compliance-and-records/nation-specific-rules"
@@ -186,10 +184,6 @@
             "group": "Farm Management",
             "pages": [
               "features/farm-management",
-              "features/farm-management/variety-evidence",
-              "features/farm-management/per-field-profit-and-loss",
-              "features/farm-management/ledger-import",
-              "features/farm-management/payback-panel",
               "features/farm-management/team-and-roles",
               "features/farm-management/agronomist-access",
               "features/farm-management/farm-map-and-siting-checks",
@@ -203,7 +197,6 @@
               "features/account-and-data",
               "features/account-and-data/consent-first-data-sharing",
               "features/account-and-data/two-factor-sign-in",
-              "features/account-and-data/farmer-sharing-groups",
               "features/account-and-data/offline-action-queue",
               "features/account-and-data/map-first-account-later"
             ]
@@ -318,9 +311,7 @@
           {
             "group": "Language & Vision Models",
             "pages": [
-              "models/scout-diagnosis",
-              "models/field-health-review",
-              "models/document-drafting"
+              "models/field-health-review"
             ]
           }
         ]
