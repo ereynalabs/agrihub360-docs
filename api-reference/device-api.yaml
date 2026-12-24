@@ -10,8 +10,8 @@ info:
 
     A device authenticates with a per-device bearer API key or a client
     certificate, posts one `{ device_id, metric_id, value }` per request, and
-    receives the stored row back with a server-assigned timestamp. Devices are
-    claimed and keys are issued in the app.
+    receives the stored row back with a server-assigned timestamp. A device
+    is connected, and its key shown once, in the app.
   contact:
     name: AgriHub360 support
     url: https://www.agrihub360.com/support
@@ -184,7 +184,7 @@ components:
         device_id:
           type: string
           format: uuid
-          description: The id of a device claimed in the app.
+          description: The device ID the app shows when you connect the sensor.
           example: "77777777-7777-7777-7777-777777777703"
         metric_id:
           type: integer

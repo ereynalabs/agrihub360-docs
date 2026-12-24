@@ -5,7 +5,7 @@ description: "Turn the decoded fields of a LoRaWAN uplink into readings on the D
 
 A LoRaWAN probe sends a few bytes per uplink. Your network server decodes them into named fields. A small bridge maps each field to a `metric_id`, converts it to the catalogue unit and posts it to the Device API, one reading per field. This page covers the mapping. The [bridge template](/devices/bridge-a-vendor-api) covers the posting.
 
-You need a claimed device and its key from the [quickstart](/quickstart), a probe registered on your network server, and a payload formatter for it. Every mainstream probe vendor publishes a formatter for The Things Stack and ChirpStack. Use the vendor's rather than decoding the byte table yourself.
+You need a device ID and its key from [Connect Your Own Sensor](/how-do-i/sensors/connect-your-own-sensor), a probe registered on your network server, and a payload formatter for it. Every mainstream probe vendor publishes a formatter for The Things Stack and ChirpStack. Use the vendor's rather than decoding the byte table yourself.
 
 ## What The Server Hands You
 
@@ -112,6 +112,6 @@ A field that is missing from an uplink is skipped, not posted as zero. A probe t
 - **Unit.** Conductivity arrives in µS/cm from some decoders and mS/cm from others. Check which before you post to `224`.
 - **Timestamp.** The server sets the timestamp on arrival. A delayed uplink or a backlog flushed after an outage is stored at the time it reached the API.
 - **Interval.** The EU868 and US915 plans both limit airtime. Fifteen minutes is the fastest sensible interval for soil; hourly is enough.
-- **One device per probe.** Claim each probe as its own device and give each its own key, so one lost key exposes one probe.
+- **One device per probe.** Connect each probe in the app as its own sensor with its own key, so one lost key exposes one probe.
 
 Next: [Webhooks](/devices/webhooks) to push events out of AgriHub360.

@@ -23,7 +23,7 @@ A stage test decides whether the crop is still inside its application window. Th
 |---|---|---|
 | Growth stage | Growth-stage model, the latest row for the planting | The job runs after the growth-stage job, so the row it reads is current |
 | Soil temperature | Metric `70`, daily means over the last 10 days, with a rising-trend check | Hold. The field is skipped only when soil moisture is also absent |
-| Soil moisture | Metric `220`, the latest reading from a device on the field, for example the [AgriHub360 Sensor](/devices/sensor) or a [device you bring](/devices/byod) | Hold. The field is skipped only when soil temperature is also absent |
+| Soil moisture | Metric `220`, the latest reading from a device on the field, for example a [weather station](/devices/weather-station) or a [sensor you connect](/devices/byod) | Hold. The field is skipped only when soil temperature is also absent |
 | Forecast rain over the next 3 days | The field's cached forecast, refreshed every 4 hours from a gridded weather model | Read from the cache; there is no fallback estimate |
 
 ### The Rule

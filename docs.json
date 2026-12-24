@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "AgriHub360",
-  "description": "AgriHub360 documentation: what each feature does on the farm, the Sensor and Hub, the Device API, and the science behind every model.1. AgriHub360 documentation: what each feature does on the farm, the Sensor and Hub, the Device API, and the science behind every model.",
+  "description": "AgriHub360 documentation: the electronic spray record, what each feature does on the farm, how to connect your own station or sensor, and the science behind every model.",
   "colors": {
     "primary": "#146134",
     "light": "#1F9A4D",
@@ -101,8 +101,8 @@
                 "group": "Sensors",
                 "pages": [
                   "how-do-i/sensors/is-a-probe-worth-it-here",
-                  "how-do-i/sensors/claim-the-sensor",
                   "how-do-i/sensors/connect-a-station",
+                  "how-do-i/sensors/connect-your-own-sensor",
                   "how-do-i/sensors/set-a-trigger",
                   "how-do-i/sensors/a-sensor-has-gone-quiet"
                 ]
@@ -111,8 +111,7 @@
                 "group": "For advisors",
                 "pages": [
                   "how-do-i/advisors/your-today-across-client-farms",
-                  "how-do-i/advisors/answer-a-held-question",
-                  "how-do-i/advisors/the-licence-and-what-a-client-pays"
+                  "how-do-i/advisors/answer-a-held-question"
                 ]
               }
             ]
@@ -195,7 +194,6 @@
             "group": "Account & Data",
             "pages": [
               "features/account-and-data",
-              "features/account-and-data/consent-first-data-sharing",
               "features/account-and-data/two-factor-sign-in",
               "features/account-and-data/offline-action-queue",
               "features/account-and-data/map-first-account-later"
@@ -214,12 +212,9 @@
         "icon": "microchip",
         "groups": [
           {
-            "group": "AgriHub360",
+            "group": "Your Devices",
             "pages": [
-              "devices/overview",
-              "devices/sensor",
-              "devices/hub",
-              "devices/open-hardware"
+              "devices/overview"
             ]
           },
           {
@@ -357,6 +352,30 @@
     {
       "source": "/how-do-i/a-sensor-has-gone-quiet",
       "destination": "/how-do-i/sensors/a-sensor-has-gone-quiet"
+    },
+    {
+      "source": "/devices/sensor",
+      "destination": "/devices/overview"
+    },
+    {
+      "source": "/devices/hub",
+      "destination": "/devices/overview"
+    },
+    {
+      "source": "/devices/open-hardware",
+      "destination": "/devices/overview"
+    },
+    {
+      "source": "/how-do-i/sensors/claim-the-sensor",
+      "destination": "/how-do-i/sensors/connect-your-own-sensor"
+    },
+    {
+      "source": "/how-do-i/advisors/the-licence-and-what-a-client-pays",
+      "destination": "/how-do-i/more/choose-a-plan"
+    },
+    {
+      "source": "/features/account-and-data/consent-first-data-sharing",
+      "destination": "/features/account-and-data"
     }
   ]
 }

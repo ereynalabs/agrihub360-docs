@@ -3,7 +3,7 @@ title: "Authentication"
 description: "Two ways a device proves who it is: a bearer API key, or a client certificate."
 ---
 
-Every request to the Device API carries a device credential, except the two [health probes](/api-reference/errors-and-limits#health-probes). The credential identifies one device. Devices are claimed and keys are issued in the app.
+Every request to the Device API carries a device credential, except the two [health probes](/api-reference/errors-and-limits#health-probes). The credential identifies one device. You get the device ID and its key when you [connect a sensor](/how-do-i/sensors/connect-your-own-sensor) in the app.
 
 ## Bearer API Key
 
@@ -16,7 +16,7 @@ curl -X POST https://devices.agrihub360.example/api/metric-values \
   -d '{"device_id":"<device-uuid>","metric_id":220,"value":42.5}'
 ```
 
-The key is issued per device in the app and shown once. Issuing a new key revokes the previous one immediately. Keys are opaque secrets, not tokens you can decode.
+The key is issued per device in the app and shown once. Issuing a new key needs the Manager role or higher, and revokes the previous one immediately. Keys are opaque secrets, not tokens you can decode.
 
 ## Client Certificate
 
@@ -36,4 +36,4 @@ A missing or invalid credential returns `401` with a reason.
 
 ## One Credential Per Device
 
-Claim each physical sensor as its own device and give it its own key. A shared key removes per-device revocation and per-device rate limiting, and one lost key then exposes every device that used it.
+Connect each physical sensor as its own device, with its own key. A shared key removes per-device revocation and per-device rate limiting, and one lost key then exposes every device that used it.

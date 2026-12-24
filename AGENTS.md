@@ -9,7 +9,7 @@ This is the AgriHub360 documentation site, built on Mintlify. Pages are MDX file
 - A feature page opens with a "How to:" line linking its task pages, when it has any.
 - Feature pages carry "What It Tells You" and "How It Works". Compliance pages carry "The Law, In Plain Words", "Where It Applies" and "What AgriHub360 Keeps".
 - Model pages follow "here's the science, here's how it's applied": The Science, How It's Applied, External Models, Validation, Limits, References. At most one diagram per page, and none where a code block already states the logic.
-- Devices are the **AgriHub360 Sensor** and the **AgriHub360 Hub**. Your own hardware is a **sensor** that posts readings (Connect Your Sensor) or a **device** that acts on webhook events (Connect Your Device).
+- AgriHub360 sells no hardware. A device is the farm's own: a **station** or a **sensor** that posts readings (Connect Your Sensor), or a **device** that acts on webhook events (Connect Your Device).
 - The API Reference documents the Device API. Endpoint pages are generated from `api-reference/device-api.yaml`; live updates from `api-reference/messagebus.yaml`.
 
 ## References
@@ -19,7 +19,7 @@ This is the AgriHub360 documentation site, built on Mintlify. Pages are MDX file
 
 ## Images
 
-- Illustrations are cartoon SVGs in `images/guides/`, drawn in the style of `images/sensor.svg`: 800x450, the same palette and outline. A page gets one only where a picture adds something.
+- Illustrations are cartoon SVGs in `images/guides/`, drawn in the style of `images/guides/live-soil-readings.svg`: 800x450, the same palette and outline. A page gets one only where a picture adds something.
 - The How Do I pages are the exception: they show the real screen, a 540 wide JPEG of the app on the demo farm at phone size, in `images/screens/`. Cartoons explain, screenshots instruct. Never a real farm's records. A screenshot under `images/screens/` is drawn inside a phone bezel by `style.css`; nothing to add in the page.
 
 ## The language floor

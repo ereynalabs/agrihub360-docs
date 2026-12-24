@@ -21,7 +21,7 @@ A pure function reads the field's daily soil-temperature series and returns the 
 
 | Input | Source | If missing |
 |---|---|---|
-| Daily mean soil temperature | The field's own soil probe, via an [AgriHub360 Sensor](/devices/sensor) or a [bring-your-own device](/devices/byod), averaged per day over the last 30 days | No output for the field: the shared rule is to skip, not approximate |
+| Daily mean soil temperature | The field's own soil probe, via a [weather station](/devices/weather-station) or a [sensor you connect](/devices/byod), averaged per day over the last 30 days | No output for the field: the shared rule is to skip, not approximate |
 | Intended crop | The field record | No output for the field |
 | Soil type | The field record: light, medium or heavy | The medium row is used and the card flags the soil type as assumed |
 | Minimum soil temperature and consecutive-day requirement | Per-crop parameter table, with a row per soil type | No output for that crop |

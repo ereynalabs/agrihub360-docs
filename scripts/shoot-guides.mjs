@@ -61,7 +61,7 @@ await go('/billing', 3500); await shot('billing');
 await go('/team'); await shot('team');
 await go('/team/invite'); await shot('team-invite');
 await go('/account/2fa'); await shot('2fa');
-await go('/devices/new'); await shot('claim-sensor');
+await go('/devices/new'); await shot('connect-your-own-sensor');
 await go('/devices'); await shot('sensors');
 await go('/devices/bridge'); await shot('connect-station');
 await go('/help/chat', 3000);

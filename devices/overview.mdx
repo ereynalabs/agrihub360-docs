@@ -1,25 +1,23 @@
 ---
 title: "Overview"
-description: "The AgriHub360 Sensor, the AgriHub360 Hub, and your own hardware."
+description: "Connect a weather station or a sensor you already own, and send farm events to your own equipment."
 ---
 
-AgriHub360 works with sensors that post readings and with devices that act on events. Every sensor, ours or yours, posts to the same [Device API](/quickstart). A device that acts receives events by [webhook](/devices/webhooks).
+AgriHub360 works with devices you already own. No record needs one: a field without a sensor runs on modelled values. A station or a sensor adds a measured reading beside them. AgriHub360 doesn't sell sensors.
 
-| Device | What it is |
+| Device | How it connects |
 |---|---|
-| [**AgriHub360 Sensor**](/devices/sensor) | Our solar LoRa soil probe. Measures soil moisture, temperature, conductivity and pH. |
-| [**AgriHub360 Hub**](/devices/hub) | Our gateway. Receives AgriHub360 Sensor uplinks and posts them to the Device API. One or more per farm, by area. |
-| [**Your own sensor**](/devices/byod) | A vendor API you already use or a LoRaWAN probe on your own network server, posting through a bridge. |
+| [**Your own weather station**](/devices/weather-station) | Its gateway uploads to AgriHub360. You type four settings. |
+| [**Soil probes on that station**](/devices/weather-station#more-soil-probes) | A probe on channels 2 to 8 becomes a sensor of its own, on its own field. |
+| [**Your own sensor**](/devices/byod) | It posts to the Device API with a device ID and a key from the app. A bridge can post for it. |
 | [**Your own device**](/devices/webhooks) | An irrigation controller, a valve or any system of yours that acts when a farm event fires. |
 
-<Frame caption="AgriHub360 Sensors post through the Hub. Your own device posts directly. Both reach the Device API.">
-  <img src="/images/devices-overview.svg" alt="" />
-</Frame>
+Readings are on the Grower and Estate plans. Each station, probe and sensor counts towards the sensors on your plan.
 
 ## How Readings Flow
 
-Every route ends at the same Device API over HTTPS, one request per reading. The field timeline, the alerts and the models read from there.
+A station's gateway uploads all its readings at once, on the interval you set. Your own sensor posts one reading per request to the [Device API](/quickstart) over HTTPS. The field timeline, the alerts and the models read from there.
 
-Each physical sensor is one device in AgriHub360, with its own id and API key. A Hub posts on behalf of the sensors it serves.
+Each physical sensor is one device in AgriHub360. Your own sensor has its own ID and key. A soil probe on a station has its own ID and uses the station's upload.
 
 Events can also flow out. See [Webhooks](/devices/webhooks).

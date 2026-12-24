@@ -15,7 +15,7 @@ channels:
     description: One topic per device and metric. Topics match exactly; there are no wildcards.
     parameters:
       device_id:
-        description: The id of a device claimed in the app.
+        description: The device ID the app shows when you connect the sensor.
       metric_id:
         description: The metric id from the catalogue, for example 220 for soil moisture.
     messages:

@@ -35,7 +35,7 @@ Two pure functions run in turn: Hargreaves reference evapotranspiration, then a 
 |---|---|---|
 | Maximum and minimum air temperature over the next 24 hours | The field's cached forecast, from a gridded weather model | ETo is taken as zero and the index is computed from the probe alone |
 | Extraterrestrial radiation $R_a$ | Computed from the field's latitude and the date in the published FAO-56 form (Allen et al., 1998), converted to mm per day | Never missing. It's computed, not fetched |
-| Soil moisture | Metric `220`, the latest reading from a device on the field, for example the [AgriHub360 Sensor](/devices/sensor) or a [device you bring](/devices/byod) | A demand-only index from ETo and the rain ahead, at low confidence |
+| Soil moisture | Metric `220`, the latest reading from a device on the field, for example a [weather station](/devices/weather-station) or a [sensor you connect](/devices/byod) | A demand-only index from ETo and the rain ahead, at low confidence |
 | Rain over the next 3 days | The field's cached forecast | Absent with the rest of the forecast: ETo is zero and the index comes from the probe alone |
 | Growth stage | Growth-stage model, through the "stage past the nitrogen window" test shared with [Nitrogen Timing](/models/nitrogen-timing) | The index is still computed and shown. No advisory is raised |
 

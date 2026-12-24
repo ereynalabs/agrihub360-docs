@@ -3,7 +3,7 @@ title: "Bridge a Vendor API"
 description: "Forward readings from a vendor API, a network server or a datalogger with the bridge template."
 ---
 
-This guide shows you how to forward readings from a system that already holds them: a vendor's cloud, a LoRaWAN network server or a datalogger. You need a claimed device and its key from the [quickstart](/quickstart).
+This guide shows you how to forward readings from a system that already holds them: a vendor's cloud, a LoRaWAN network server or a datalogger. You need a device ID and its key: [Connect Your Own Sensor](/how-do-i/sensors/connect-your-own-sensor) in the app gives you both.
 
 The **bridge** is a script that pulls readings from the vendor's cloud or network server, by polling or from a webhook, maps each one to a `metric_id`, and posts it to `POST /api/metric-values`, one request per reading. Copy the template below and replace `fetchVendorReadings`. The template's API calls are verified against a live server.
 
@@ -19,7 +19,7 @@ The template needs Node 18 or later and uses the built-in `fetch`.
 
 | Variable | Description |
 |---|---|
-| `AGRIHUB_DEVICE_ID` | The id of a device claimed in the app. |
+| `AGRIHUB_DEVICE_ID` | The device ID the app shows when you connect the sensor. |
 | `AGRIHUB_DEVICE_KEY` | The device's API key. |
 | `AGRIHUB_INGEST_URL` | Overrides the ingest URL. |
 | `POLL_INTERVAL_MS` | Overrides the poll interval. Default 15 minutes. |

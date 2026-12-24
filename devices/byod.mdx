@@ -1,14 +1,20 @@
 ---
 title: "Bring Your Own Sensor"
-description: "The contract your sensor has to meet to post readings, and two ways to meet it."
+description: "The contract your sensor has to meet to post readings, and the ways to meet it."
 ---
 
-Any sensor that can make an HTTPS request, directly or through a bridge, can send readings to AgriHub360. This page covers the contract your sensor has to meet. The pages after it cover two ways to meet it. A device that acts on events rather than producing readings is covered under [Webhooks](/devices/webhooks).
+How to: [Connect Your Own Sensor](/how-do-i/sensors/connect-your-own-sensor).
+
+Any sensor that can make an HTTPS request, directly or through a bridge, can send readings to AgriHub360. This page covers the contract your sensor has to meet. A weather station with a customized upload needs none of it: see [Your Own Weather Station](/devices/weather-station). A device that acts on events rather than producing readings is covered under [Webhooks](/devices/webhooks).
 
 | Path | Use it when |
 |---|---|
 | [Bridge a Vendor API](/devices/bridge-a-vendor-api) | Your readings already sit in another vendor's cloud. |
 | [Map a LoRaWAN Uplink](/devices/map-a-lorawan-uplink) | Your probes report to your own LoRaWAN network server. |
+
+## Get A Device Id And Key
+
+In the app, open **Sensors**, then **Connect your own sensor**. Name the sensor, pick its field, and copy the device ID and the key. The key is shown once. You need the Operator role or higher, and a Grower or Estate plan.
 
 ## How It Works
 
@@ -27,7 +33,7 @@ curl -X POST https://devices.agrihub360.example/api/metric-values \
 
 | Field | Type | Description |
 |---|---|---|
-| `device_id` | string (uuid) | The id of a device claimed in the app. |
+| `device_id` | string (uuid) | The device ID the app shows when you connect the sensor. |
 | `metric_id` | integer | What you measured. See [metric ids](/devices/metrics). |
 | `value` | number or string | The reading. Stored as a string. Units aren't converted. |
 
@@ -35,13 +41,13 @@ The response is the stored row with a server-assigned `timestamp` in epoch milli
 
 ## Authentication
 
-Send the device's API key as a bearer token: `Authorization: Bearer <api_key>`. You get the key when you claim the device in the app. It's shown once.
+Send the device's API key as a bearer token: `Authorization: Bearer <api_key>`. You get the key when you connect the sensor in the app.
 
 Devices behind a TLS-terminating proxy can use a client certificate instead. See [Authentication](/api-reference/authentication).
 
 ## Guidelines
 
-* **One device per physical sensor.** Claim each one and give each its own key.
+* **One device per physical sensor.** Connect each one in the app, so each has its own key.
 * **Don't send a timestamp.** The server sets it on arrival. If you buffer readings offline and flush later, they're stored with the time they arrived.
 * **Don't send filler readings.** A device that goes quiet is shown as stale in the app. A repeated old value looks current.
 * **Check your first readings** against a handheld meter in the same soil. A wrong scale factor in a decoder produces plausible numbers.
