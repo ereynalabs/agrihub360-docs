@@ -64,6 +64,9 @@
                 "group": "Records",
                 "pages": [
                   "how-do-i/records/log-a-spray",
+                  "how-do-i/records/download-the-spray-record",
+                  "how-do-i/records/check-the-spray-record",
+                  "how-do-i/records/bring-in-a-spray-spreadsheet",
                   "how-do-i/records/log-fertiliser-or-manure",
                   "how-do-i/records/add-a-photo-to-a-record",
                   "how-do-i/records/let-the-assistant-draft-a-record",
@@ -172,6 +175,7 @@
               "features/compliance-and-records/nvz-nitrogen-records",
               "features/compliance-and-records/sfi-2026-evidence",
               "features/compliance-and-records/spray-log-with-mapp-check",
+              "features/compliance-and-records/electronic-spray-records",
               "features/compliance-and-records/eudr-dossier",
               "features/compliance-and-records/one-compliance-vault",
               "features/compliance-and-records/records-timeline",

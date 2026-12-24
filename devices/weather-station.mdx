@@ -51,8 +51,21 @@ A weather station you already own joins the farm through the customized upload i
 | `dailyrainin` | rain since midnight, mm | 232 |
 | `soilmoisture1` | soil moisture, %, the WH51 on channel 1 | 220 |
 | `tf_ch1` | soil temperature, °C, the WN34 on channel 1 | 70 |
+| `soilbatt1`, `tf_batt1` | battery, %, the lower of the two channel 1 probe cells | 200 |
 
-Units are converted on the way in. Not fed: soil probes on channels 2 to 8, solar radiation and UV, lightning and battery levels. Put the probe that matters on channel 1.
+Units are converted on the way in. Not fed: solar radiation and UV, lightning and the battery of any other sensor.
+
+## More Soil Probes
+
+A soil probe on channels 2 to 8 is a sensor of its own. It sits on its own field and carries its own battery. On the station's page, pick the channel under **More soil probes** and add it, then assign the new sensor to its field. Each probe counts towards the sensors on your plan.
+
+| Gateway field, channel N from 2 to 8 | Stored under the probe as | Metric |
+|---|---|---|
+| `soilmoistureN` | soil moisture, % | 220 |
+| `tf_chN` | soil temperature, °C | 70 |
+| `soilbattN`, `tf_battN` | battery, %, the lower of the two cells | 200 |
+
+A probe that has not been added is not stored.
 
 Every reading carries the station as its source. A field with both a station and an AgriHub360 Sensor names both under its chart.
 

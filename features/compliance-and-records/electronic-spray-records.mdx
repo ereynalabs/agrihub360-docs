@@ -1,0 +1,89 @@
+---
+title: "Electronic Spray Records"
+description: "The spray record as a file a computer can read, with the EPPO crop code and the BBCH growth stage, as Regulation (EU) 2023/564 asks."
+---
+
+How to: [Log a Spray](/how-do-i/records/log-a-spray), [Download the Spray Record](/how-do-i/records/download-the-spray-record), [Check the Spray Record](/how-do-i/records/check-the-spray-record), [Bring In a Spray Spreadsheet](/how-do-i/records/bring-in-a-spray-spreadsheet).
+
+From 1 January 2027 a professional user of plant protection products in Northern Ireland holds the spray record electronically, in a format a computer can read. The rule is an EU regulation, so it applies in every EU member state as well. A paper diary or a PDF no longer meets it.
+
+## The Law, In Plain Words
+
+Article 67 of Regulation (EC) No 1107/2009 has asked for a spray record since 2011: the product, the time and the dose of application, the area and the crop [4]. Commission Implementing Regulation (EU) 2023/564 sets what that record contains and the form it is kept in [1].
+
+**The record has seven items.** For a treatment of a field or any other surface area, the Annex lists them [1].
+
+| Item | What is recorded |
+|---|---|
+| Type of use | A surface area, a closed space such as a grain store, or seed |
+| Product | The product name and its authorisation number |
+| Time | The date, and the start time where the label restricts use to a time of day |
+| Dose | Kilograms or litres of product per hectare |
+| Where | The location or identification of the treated area |
+| How much | The number of hectares treated |
+| Crop | The crop or land use, as an EPPO code where one applies, and the BBCH growth stage where the label restricts use to a stage |
+
+A store treatment records the store and its volume in place of the field and its area. A seed treatment records the amount of seed and its batch number [1].
+
+**The record is kept electronically.** Article 2 requires a machine-readable format [1]. DAERA describes that as a file whose contents can be searched, analysed and moved between systems without typing them again. It names CSV, Excel workbooks, XML and JSON as formats that count. A PDF or a scanned image does not [2].
+
+**The record is made promptly.** Article 3 requires the entry "without undue delay". A record first written on paper is transferred within 30 days of use. Until 2030 a member state may allow longer, so long as every record for a year is in electronic form by 31 January of the next [1].
+
+**The record is handed over on request.** The authority receives it without undue delay, and within 10 working days if it asks before the transfer period has ended. A contractor who sprays for someone else gives that person access to the record [1].
+
+| Rule | Value |
+|---|---|
+| Regulation applies | 1 January 2026 [1] |
+| Electronic format required in Northern Ireland | 1 January 2027 [2] |
+| Year's records in electronic form | By 31 January of the following year [2] |
+| Produced to DAERA | Within 10 working days of a request [2] |
+| Formats that count | CSV, XLSX, XML, JSON [2] |
+| Formats that do not | PDF, scanned images [2] |
+
+An **EPPO code** is a short code for a plant, kept by the European and Mediterranean Plant Protection Organization. Winter wheat is TRZAW. A **BBCH stage** is a two-digit number for how far a crop has grown, from 00 at dry seed to 99 at harvested product. Growth stage 32 on a cereal is the second node.
+
+## Where It Applies
+
+| Place | What applies | From |
+|---|---|---|
+| EU member states | Regulation (EU) 2023/564 in full. A member state may defer the electronic format to 1 January 2027 and may ask for more items [1][2] | 1 January 2026 |
+| Northern Ireland | The same regulation. The new items apply from 1 January 2026 with no penalties during 2026. The electronic format is required from 1 January 2027 [2] | 1 January 2027 |
+| Great Britain | Article 67 as retained: the five-item record, kept three years, on paper or electronically [4]. EU rules on plant protection products apply from 1 March 2028. The guidance does not yet say whether the record-keeping regulation is among them [3] | 1 March 2028, scope to be confirmed |
+
+DAERA publishes a spreadsheet template for the record. A professional user may use it, their own template or software [2].
+
+## What AgriHub360 Keeps
+
+A spray is logged on the phone as it is applied. The entry holds each item of the Annex.
+
+| Item | Where it comes from |
+|---|---|
+| Type of use | A field, seed or a store, chosen on the entry. A seed treatment carries the tonnes of seed and its batch number. A store treatment carries the store's name and the cubic metres treated, in place of a field and its area |
+| Product and authorisation number | Picked from the register, typed with the MAPP number from the label, or read from a photo of the label for you to check |
+| Date and time | Stamped when the entry is saved, or the date and start time you type for a spray logged afterwards. A date in the future is refused |
+| Corrections | A saved spray can be corrected. The file gives the date of the last correction in its own column, empty on a line that stands as entered |
+| Dose | The rate entered, in litres or kilograms per hectare |
+| Treated area | The field the spray was logged against, by name, with its official parcel number beside it. The number comes from the map file on upload, or is typed on the field's spray log. It is empty until one of those happens |
+| Hectares treated | The area entered, or the whole field when it is left blank |
+| Crop, EPPO code and BBCH stage | The field's crop and its EPPO code, written on the entry at the time. The BBCH stage is taken from the growth stage box when it holds a two-digit code |
+| Conditions | Air temperature, humidity, wind and Delta-T at the time, beyond what the regulation asks. Each is a measured value when a sensor on the farm reported within 30 minutes, and a modelled value from the forecast otherwise. The file says which |
+
+The crop is written on the entry and does not change when the rotation moves on. A cover crop mix and fallow carry the crop name and no EPPO code. The file contains EPPO Codes ([www.eppo.int](https://www.eppo.int)), used under the EPPO Codes Open Data Licence [5].
+
+The year's record downloads from the Records tab as an Excel file or a CSV file on every plan. The Excel file uses the column headings of DAERA's template. Finish time, method of application and wind direction are optional on the spray sheet, and a column left blank there stays empty in the file. The Business ID comes from the farm's settings. The CSV file is described here. It has one column for each item above, in the Annex's order, and then the columns an assurance assessor reads: target, operator, water volume and tank mix. The file opens in Excel. The same record prints as a PDF in the [One Compliance Vault](/features/compliance-and-records/one-compliance-vault) for an assessor who wants paper. The product check at entry is on [Spray Log with MAPP Check](/features/compliance-and-records/spray-log-with-mapp-check).
+
+<Note>
+Keeping the record is the professional user's duty. AgriHub360 holds what was entered and does not warrant that a file satisfies an inspector.
+</Note>
+
+## References
+
+<div className="refs">
+
+1. European Commission, 2023. [Commission Implementing Regulation (EU) 2023/564 as regards the content and format of the records of plant protection products kept by professional users](https://eur-lex.europa.eu/eli/reg_impl/2023/564/oj). Official Journal of the European Union, L 74.
+2. DAERA. [New requirements for plant protection product (PPP) record keeping by professional users](https://www.daera-ni.gov.uk/articles/new-requirements-plant-protection-product-ppp-record-keeping-professional-users).
+3. Defra, 2026. [Pesticide changes for farmers and growers](https://www.gov.uk/guidance/pesticide-changes-for-farmers-and-growers). GOV.UK.
+4. legislation.gov.uk. [Regulation (EC) No 1107/2009, Article 67, as retained in Great Britain](https://www.legislation.gov.uk/eur/2009/1107/article/67).
+5. EPPO, 2014. [EPPO Codes Open Data Licence](https://data.eppo.int/data/Open_Licence.pdf).
+
+</div>
